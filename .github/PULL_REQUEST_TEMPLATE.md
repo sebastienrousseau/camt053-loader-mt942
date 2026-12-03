@@ -1,4 +1,4 @@
-<!-- SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau <sebastian.rousseau@gmail.com> -->
+<!-- SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com> -->
 <!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
 <!--
 Shape: ~/Code/PR-TEMPLATE.md. Open with the two-line BLUF: line 1 begins
