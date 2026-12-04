@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau <sebastian.rousseau@gmail.com>
+# SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 # Advisory audit for the CI "Audit" job, which runs pip-audit over the
 # hash-pinned ci.txt (the runtime dependency and the whole toolchain).

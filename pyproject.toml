@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau <sebastian.rousseau@gmail.com>
+# SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 [project]
 name = "camt053-loader-mt942"
@@ -7,7 +7,7 @@ description = "Convert legacy SWIFT MT942 interim transaction reports to camt.05
 readme = "README.md"
 requires-python = ">=3.11"
 license = "Apache-2.0 OR MIT"
-authors = [{ name = "Sebastien Rousseau", email = "sebastian.rousseau@gmail.com" }]
+authors = [{ name = "Sebastien Rousseau", email = "sebastienrousseau@users.noreply.github.com" }]
 keywords = [
     "iso20022",
     "camt052",
