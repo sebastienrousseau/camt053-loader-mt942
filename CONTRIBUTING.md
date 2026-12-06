@@ -39,11 +39,13 @@ its keep.
   or raises `ValueError`. `fuzz/fuzz_parse_mt942.py` is the coverage-guided
   Atheris counterpart CI runs (Linux x86_64 only).
 - `tests/test_suite_conformance.py` and
-  `tests/test_suite_conformance_tooling.py`: shared across every repository
-  in the suite. **Do not edit them here.** They are generated from one
-  canonical set, and a local edit fails that file's
-  `test_this_file_is_the_canonical_copy` by design;
-  the point is that no repository can quietly weaken a shared gate.
+  `tests/test_suite_conformance_tooling.py`: shared across the suite
+  repositories. **Do not edit them here.** They are generated from
+  canonical copies in code-portfolio-compliance (`suite_conformance/`,
+  rolled out with `tools/suite_rollout.py`) and edited there only, and a
+  local edit fails that file's `test_this_file_is_the_canonical_copy` by
+  design; the point is that no repository can quietly weaken a shared
+  gate.
 
 ## Benchmarks
 
