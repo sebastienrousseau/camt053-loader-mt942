@@ -26,6 +26,13 @@ suite (`camt053`, `camt053-mcp`, `camt053-lsp`, `camt053-writer-xlsx`,
 - The copy also catches up with the canonical one: the release-workflow
   check accepts a published GitHub release as well as a tag push.
 
+### Security
+
+- The CI audit tooling floors `filelock >= 4.3.0` and locks 4.3.3 (it
+  pinned 4.2.9), so none of the 30 filelock advisories published on
+  2026-12-04 (GHSA-jcf5-mpj4-xfg8 and 29 others, all fixed in 4.3.0) can
+  resolve. Only filelock moved in `requirements/audit.txt`.
+
 ## [0.0.26] - 2026-11-09
 
 The camt053 suite's 0.0.26 release, core first. Parsing is unchanged.
