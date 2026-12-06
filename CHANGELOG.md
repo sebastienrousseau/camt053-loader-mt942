@@ -25,6 +25,13 @@ suite (`camt053`, `camt053-mcp`, `camt053-lsp`, `camt053-writer-xlsx`,
   ceilings, and a new check fails if either file goes missing.
 - The copy also catches up with the canonical one: the release-workflow
   check accepts a published GitHub release as well as a tag push.
+- `tests/test_suite_conformance.py` and
+  `tests/test_suite_conformance_tooling.py` take the current canonical
+  copies from code-portfolio-compliance (`suite_conformance/`, rolled
+  out with `tools/suite_rollout.py`): their docstrings and the
+  self-check's failure message now say where to change them. No
+  assertion changes. `CONTRIBUTING.md` now say the same, and no longer
+  describe one file from one canonical set.
 
 ### Security
 
