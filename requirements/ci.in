@@ -22,6 +22,6 @@ complexipy>=9.0.0
 reuse>=6.3.0
 # reuse detects encodings with python-magic, which needs the system libmagic
 # (absent on stock macOS); charset-normalizer is its pure-Python fallback.
-charset-normalizer>=3.0
+charset-normalizer>=3.5.3
 # Property-based fuzzing: tests/test_fuzz.py.
 hypothesis>=6.170.27
