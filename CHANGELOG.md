@@ -32,6 +32,11 @@ suite (`camt053`, `camt053-mcp`, `camt053-lsp`, `camt053-writer-xlsx`,
   self-check's failure message now say where to change them. No
   assertion changes. `CONTRIBUTING.md` now say the same, and no longer
   describe one file from one canonical set.
+- Development dependencies move up, with matching floors in
+  `requirements/ci.in`: ruff 0.17.4 to 0.17.6, complexipy 8.3.0 to
+  9.0.0, hypothesis 6.170.14 to 6.170.29, charset-normalizer 3.5.2 to
+  3.5.3 and packaging 26.3 to 26.4 (the last two also in the audit and
+  build lockfiles).
 
 ### Security
 
