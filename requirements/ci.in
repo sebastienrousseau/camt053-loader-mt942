@@ -11,7 +11,7 @@
 camt053>=0.0.26,<1
 pytest>=9.2.0,<10
 pytest-cov>=6.0.0,<8
-ruff>=0.17.6,<0.18
+ruff>=0.17.7,<0.18
 mypy>=2.4.1,<3
 interrogate>=1.7
 packaging>=26.4
@@ -24,4 +24,4 @@ reuse>=6.3.0
 # (absent on stock macOS); charset-normalizer is its pure-Python fallback.
 charset-normalizer>=3.5.3
 # Property-based fuzzing: tests/test_fuzz.py.
-hypothesis>=6.170.27
+hypothesis>=6.170.44
