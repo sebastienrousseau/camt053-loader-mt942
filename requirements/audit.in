@@ -11,4 +11,4 @@ pip-audit>=2.9
 # and 29 other advisories published 2026-12-04, all fixed in 4.3.0 (earlier:
 # GHSA-9vhv-jxww-xfm5, GHSA-567q-5qvw-pf92 and GHSA-v4x8-3wr5-3wq8, fixed in
 # 4.2.1); 4.2.1 and later need Python 3.11.
-filelock>=4.5.0
+filelock>=4.6.2
